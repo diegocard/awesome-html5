@@ -20,7 +20,7 @@ A curated list of awesome HTML5 resources. Inspired by [awesome-php](https://git
   - [Media Elements](#media-elements)
   - [Forms](#forms)
   - [Time](#time)
-  - [WebVTT](#webtt)
+  - [WebVTT](#webvtt)
   - [HTML Imports](#html-imports)
 - [Development APIs](#development-apis)
   - [Permissions](#permissions)
@@ -154,6 +154,8 @@ A curated list of awesome HTML5 resources. Inspired by [awesome-php](https://git
 ### WebVTT
 
 * [First draft from W3C](http://www.w3.org/TR/2014/WD-webvtt1-20141113/)
+* [WebVTT specification from W3C](https://www.w3.org/TR/webvtt1/)
+* [Loading WebVTT captions with disabled and hidden text tracks](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html#disabled-text-track)
 
 ### HTML Imports
 
