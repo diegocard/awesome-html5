@@ -114,6 +114,7 @@ A curated list of awesome HTML5 resources. Inspired by [awesome-php](https://git
 * [Tutorial from MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
 * [Various Tutorials](https://www.html5canvastutorials.com/)
 * [Cheat Sheet](https://simon.html5.org/dump/html5-canvas-cheat-sheet.html)
+* [Canvas OLED Screen Crack & CPS Clicker Demo (MIT)](https://github.com/yhlzluo/canvas-screen-crack-and-clicker-demo) - Zero-dependency single-file HTML5 Canvas fracture & tactile button example with procedural Web Audio SFX.
 
 ### Head
 
