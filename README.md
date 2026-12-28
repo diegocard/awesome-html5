@@ -329,6 +329,7 @@ A curated list of awesome HTML5 resources. Inspired by [awesome-php](https://git
 * [How fast are web workers?](https://hacks.mozilla.org/2015/07/how-fast-are-web-workers/)
 * [Web Workers in MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers)
 * [Getting started with Web Workers](https://code.tutsplus.com/tutorials/getting-started-with-web-workers--net-27667)
+* [What is a Web Worker? When it pays off, and the postMessage copy cost](https://html5advent.com/guides/web-workers)
 
 ## WebGL
 
