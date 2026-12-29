@@ -230,6 +230,8 @@ A curated list of awesome HTML5 resources. Inspired by [awesome-php](https://git
 * [Shadow DOM v1: self-contained web components](https://developers.google.com/web/fundamentals/web-components/shadowdom)
 * [What's New in Shadow DOM v1 (by examples)](https://hayato.io/2016/shadowdomv1/)
 
+* [RollUI — Single-file offline HTML5 layout remixer isolating 4,624 components via Declarative Shadow DOM](https://github.com/yqy624/RollUI)
+
 ### Data Binding
 
 * [Data-binding Revolutions with Object.observe()](https://www.html5rocks.com/en/tutorials/es7/observe/)
